@@ -14,7 +14,6 @@ import { userLoaded } from "reducers/authActions";
 
 // Helpers
 import { getEnvironmentVariable } from "helpers/environmentVariableHelpers.js";
-import { authInfo } from "helpers/authorizationHelpers.js";
 
 import Cookies from 'js-cookie';
 import {useSearchParams} from "react-router-dom";
