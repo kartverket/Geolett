@@ -30,12 +30,12 @@
     "@kartverket/geonorge-web-components": "^4.0.7",
     "@mdxeditor/editor": "^3.23.2",
     "@uiw/react-md-editor": "^3.20.2",
-    "axios": "^1.7.4",
+    "axios": "^1.21.1",
     "connected-react-router": "^6.9.1",
     "copy-webpack-plugin": "^11.0.0",
     "cross-env": "^7.0.3",
     "history": "^5.3.0",
-    "js-cookie": "^3.0.1",
+    "js-cookie": "^3.0.8",
     "oidc-client-ts": "^3.3.0",
     "prop-types": "^15.8.1",
     "react": "^18.2.0",
@@ -45,8 +45,8 @@
     "react-helmet": "^6.1.0",
     "react-redux": "^8.0.2",
     "react-redux-toastr": "^7.6.5",
-    "react-router": "^6.3.0",
-    "react-router-dom": "^6.3.0",
+    "react-router": "^6.30.6",
+    "react-router-dom": "^6.30.6",
     "react-scripts": "^5.0.1",
     "redux": "^4.0.5",
     "redux-first-history": "^5.0.12",
@@ -55,6 +55,13 @@
   },
   "devDependencies": {
     "redux-devtools-extension": "^2.13.8"
+  },
+  "resolutions": {
+    "@mdxeditor/editor/js-yaml": "^4.3.2",
+    "nth-check": "^2.1.1",
+    "underscore": "^1.13.8",
+    "serialize-javascript": "^7.1.4",
+    "postcss": "^8.5.34"
   },
   "packageManager": "yarn@1.22.19+sha1.4ba7fc5c6e704fce2066ecbfb0b0d8976fe62447"
 }
